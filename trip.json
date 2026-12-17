@@ -1,0 +1,1046 @@
+{
+ "title": "北卡山区 + 三角区 · 12/18–12/25",
+ "subtitle": "RDU → Asheville → Hot Springs → Blowing Rock → Durham / Chapel Hill → RDU",
+ "dates": "2026 年 12 月 18 日 — 25 日 · 7 晚 · 4 人",
+ "updated": "2026-12-17",
+ "assume": "假设：12/18 14:00 落地 RDU（Raleigh-Durham）。草稿没写机场，但“开 4 小时到 Asheville”+“最后从 Durham/Raleigh 飞走”只对得上 RDU。Toby 请确认；若不是 RDU，12/18 行程要重排。",
+ "people": [
+  [
+   "Toby",
+   "负责人 / 主司机 / 预订"
+  ],
+  [
+   "Rosemary",
+   "餐饮 / 副司机"
+  ],
+  [
+   "Kevin",
+   "导航 / 停车 / 路况"
+  ],
+  [
+   "Jasik",
+   "钱（Splitwise）/ 每日清单 / 12/24 带队"
+  ]
+ ],
+ "stays": [
+  {
+   "name": "Asheville ×3",
+   "from": 0,
+   "to": 2
+  },
+  {
+   "name": "Blowing Rock ×2",
+   "from": 3,
+   "to": 4
+  },
+  {
+   "name": "RDU 机场附近 ×2",
+   "from": 5,
+   "to": 6
+  }
+ ],
+ "milestones": [
+  {
+   "day": 0,
+   "label": "14:00 落地"
+  },
+  {
+   "day": 1,
+   "label": "查 Pretty Place 开放表"
+  },
+  {
+   "day": 2,
+   "label": "Candlelight 入屋时间"
+  },
+  {
+   "day": 3,
+   "label": "温泉 12:30"
+  },
+  {
+   "day": 4,
+   "label": "15:30 停售"
+  },
+  {
+   "day": 7,
+   "label": "07:00 出发"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-18",
+   "dow": "周五",
+   "short": "落地 → Asheville",
+   "title": "RDU 落地，取车，I-40 一路向西到 Asheville",
+   "sleep": "Asheville（第 1 晚）",
+   "notes": [
+    "日落 17:19（Asheville，已核实）",
+    "15:00 出发，约 17:30 天黑，后面约 3 小时是夜路（含 Old Fort 上山段）",
+    "只走 I-40，别跟导航抄小路"
+   ],
+   "stops": [
+    {
+     "id": "rdu",
+     "name": "RDU 机场 · 取 Hertz",
+     "cat": "transport",
+     "lat": 35.88036,
+     "lon": -78.78724,
+     "time": "14:00",
+     "note": "落地后去机场租车中心取车。Hertz RDU 平日 05:00–23:59（已核实）。所有司机都登记为授权驾驶员，问清 12/25 早上怎么还车。",
+     "v": "ok",
+     "src": "https://www.hertz.com/us/en/location/unitedstates/northcarolina/raleigh/rdut11"
+    },
+    {
+     "id": "morganton",
+     "name": "Morganton 加油 + 简单晚饭",
+     "cat": "food",
+     "lat": 35.7454,
+     "lon": -81.6848,
+     "time": "18:30",
+     "note": "开了约 3.5 小时，休息吃饭、加满油、上厕所，再走最后 1 小时多的山段。",
+     "v": "est"
+    },
+    {
+     "id": "avl1",
+     "name": "Asheville 酒店入住",
+     "cat": "hotel",
+     "lat": 35.5951,
+     "lon": -82.5515,
+     "time": "20:15",
+     "note": "全程约 385 km，纯开车约 4 小时 50 分（OSRM 估算，不含堵车），加取车和停站，20:00 后到（估计）。到了就休息。",
+     "v": "est"
+    }
+   ],
+   "alt": "航班晚点超过 1.5 小时：当晚就住 Hickory/Morganton，别摸黑开山路；12/19 早 7:00 出发直接去 Pretty Place（约 1.5–2 小时）。路面结冰：查 drivenc.gov，必要时同样中途住下。"
+  },
+  {
+   "date": "2026-12-19",
+   "dow": "周六",
+   "short": "Pretty Place + Chimney Rock",
+   "title": "Pretty Place 教堂 → Chimney Rock 州立公园",
+   "sleep": "Asheville（第 2 晚）",
+   "via": {
+    "2": [
+     [
+      35.318,
+      -82.461
+     ],
+     [
+      35.4512,
+      -82.2876
+     ]
+    ],
+    "4": [
+     [
+      35.4512,
+      -82.2876
+     ],
+     [
+      35.318,
+      -82.461
+     ]
+    ]
+   },
+   "notes": [
+    "前一晚 + 今早都查 Pretty Place 开放表",
+    "Pretty Place 12/1–3/15 无厕所",
+    "走 US-64，不走 US-74A Gerton 段"
+   ],
+   "stops": [
+    {
+     "id": "avl2a",
+     "name": "Asheville 出发",
+     "cat": "hotel",
+     "lat": 35.5951,
+     "lon": -82.5515,
+     "time": "07:45",
+     "note": "早饭在酒店或路上买。到 Pretty Place 约 1 小时 15 分（营地官网说法，已核实）。",
+     "v": "ok",
+     "src": "https://www.campgreenville.org/frequently-asked-questions"
+    },
+    {
+     "id": "pretty",
+     "name": "Pretty Place 教堂（YMCA Camp Greenville, SC）",
+     "cat": "sight",
+     "lat": 35.13381,
+     "lon": -82.57537,
+     "time": "09:05",
+     "note": "免费；白天开放，但有婚礼/活动时不开放，周六最常被订。开放表提前约 2 周公布，官方要求当天也再查一次。2026 指南：12/1–3/15 现场无厕所（官网另一页写有流动厕所，两处不一致，按没有准备）。山顶比 Asheville 冷、风大。",
+     "v": "ok",
+     "src": "https://www.campgreenville.org/pretty-place"
+    },
+    {
+     "id": "crlunch",
+     "name": "Chimney Rock 小镇午饭",
+     "cat": "food",
+     "lat": 35.43982,
+     "lon": -82.24856,
+     "time": "11:10",
+     "note": "Pretty Place → Hendersonville → US-64 东行，约 1 小时 20 分（US-64 已于 2026 年 3 月全线恢复）。小镇还在灾后施工，停车位少，店可能不多，备点零食。",
+     "v": "est",
+     "src": "https://www.chimneyrockpark.com/info-and-tickets/"
+    },
+    {
+     "id": "chimney",
+     "name": "Chimney Rock 州立公园",
+     "cat": "park",
+     "lat": 35.43216,
+     "lon": -82.24955,
+     "time": "12:00",
+     "note": "成人 $17（已核实）。11–12 月入口 8:30–16:30，园区 18:00 关；Skyline 步道 16:00 关，瀑布步道 17:00 关（已核实）。官网写电梯“目前运行”（已核实），所以可以爬 499 级台阶上去（约 25 分钟），坐电梯下来；当天以现场为准。周末建议网上预约 1 小时时段。",
+     "v": "ok",
+     "src": "https://www.chimneyrockpark.com/hours/"
+    },
+    {
+     "id": "avl2b",
+     "name": "回 Asheville",
+     "cat": "hotel",
+     "lat": 35.5951,
+     "lon": -82.5515,
+     "time": "15:45",
+     "note": "原路 US-64 → Hendersonville → I-26，约 1 小时 10 分，17:00 左右到，赶在 17:19 日落前。草稿说 50 分钟是走 US-74A 经 Gerton 的近路，那段在修（单车道、夜间封路），别走。",
+     "v": "est",
+     "src": "https://ncdot.publicinput.com/m10634"
+    }
+   ],
+   "alt": "Pretty Place 当天被订或结冰：睡个懒觉，10:00 出发直接去 Chimney Rock，下午加 Lake Lure 湖边散步。Chimney Rock 因冰雪关闭（打 828-625-9611）：改 Asheville 市区 + River Arts District。"
+  },
+  {
+   "date": "2026-12-20",
+   "dow": "周日",
+   "short": "Biltmore 圣诞",
+   "title": "Biltmore 庄园：白天逛园区，晚上 Candlelight 进主楼",
+   "sleep": "Asheville（第 3 晚）",
+   "notes": [
+    "12/20 是 Candlelight 日期（已核实）",
+    "票面时间 = 进主楼时间，不能迟到",
+    "今天就买票：12 月周末常卖光"
+   ],
+   "stops": [
+    {
+     "id": "rad",
+     "name": "River Arts District + 早午饭",
+     "cat": "food",
+     "lat": 35.58557,
+     "lon": -82.56634,
+     "time": "10:30",
+     "note": "慢慢起床。艺术家工作室聚集区，周日部分店晚开（估计）。",
+     "v": "est"
+    },
+    {
+     "id": "antler",
+     "name": "Biltmore · Antler Hill 村 + 酒庄",
+     "cat": "sight",
+     "lat": 35.55565,
+     "lon": -82.58295,
+     "time": "13:00",
+     "note": "Candlelight 票都包含白天园区：花园、温室、Antler Hill 村和酒庄、商店（已核实）。酒庄有免费品酒（估计），司机别喝。",
+     "v": "ok",
+     "src": "https://www.biltmore.com/things-to-do/events/christmas/candlelight-christmas-evenings/"
+    },
+    {
+     "id": "gardens",
+     "name": "Biltmore 花园 + 温室",
+     "cat": "park",
+     "lat": 35.5385,
+     "lon": -82.5507,
+     "time": "15:00",
+     "note": "冬天花园以温室为主。16:30 后天快黑，转室内。",
+     "v": "est"
+    },
+    {
+     "id": "biltmore",
+     "name": "Biltmore House · Candlelight 夜场",
+     "cat": "sight",
+     "lat": 35.54078,
+     "lon": -82.55316,
+     "time": "17:30",
+     "note": "按票面入屋时间准时到（官方只说“不晚于入屋时间”，没有 16:30 入园的硬规定）。票价随日期浮动，约 $135 起/成人（估计，以官网为准）。12/24 不开夜场。部分票种白天部分可改到第二天用（已核实）。",
+     "v": "ok",
+     "src": "https://www.biltmore.com/help-center/candlelight-christmas-evenings/"
+    },
+    {
+     "id": "avl3",
+     "name": "回酒店",
+     "cat": "hotel",
+     "lat": 35.5951,
+     "lon": -82.5515,
+     "time": "20:00",
+     "note": "庄园内的路天黑后很慢，小心鹿。晚饭可以在庄园里吃，或回市区。",
+     "v": "est"
+    }
+   ],
+   "alt": "12/20 夜场卖光：看 12/19 晚上有没有票，有就和 12/19 白天行程对调（Pretty Place/Chimney Rock 放 12/20）。都没有：买白天 House & Grounds 票。下雨不影响，主楼在室内。"
+  },
+  {
+   "date": "2026-12-21",
+   "dow": "周一",
+   "short": "Hot Springs → Blowing Rock",
+   "title": "Hot Springs 小镇：阿巴拉契亚步道 + 温泉，再北上 Blowing Rock",
+   "sleep": "Blowing Rock（第 1 晚）",
+   "via": {
+    "4": [
+     [
+      35.8265,
+      -82.549
+     ],
+     [
+      35.9154,
+      -82.0646
+     ],
+     [
+      36.0646,
+      -81.8737
+     ]
+    ]
+   },
+   "notes": [
+    "温泉 Helene 后已重开，7 天营业",
+    "蓝岭公园大道多段关闭 → 全程走普通公路",
+    "13:45 必须出发，赶在天黑前到"
+   ],
+   "stops": [
+    {
+     "id": "avl4",
+     "name": "Asheville 退房出发",
+     "cat": "hotel",
+     "lat": 35.5951,
+     "lon": -82.5515,
+     "time": "08:45",
+     "note": "US-25/70 往北，约 50 分钟。",
+     "v": "est"
+    },
+    {
+     "id": "lovers",
+     "name": "Lovers Leap 环线（AT 段）",
+     "cat": "park",
+     "lat": 35.89255,
+     "lon": -82.8184,
+     "time": "09:45",
+     "note": "从 Silvermine 停车场出发，约 2.6 km，有陡坡，俯瞰 French Broad 河。阿巴拉契亚步道就从小镇主街穿过。出发前看林务局 Helene 关闭公告。",
+     "v": "est",
+     "src": "https://www.fs.usda.gov/r08/northcarolina/recreation/hot-springs-area"
+    },
+    {
+     "id": "hslunch",
+     "name": "Hot Springs 小镇午饭",
+     "cat": "food",
+     "lat": 35.8936,
+     "lon": -82.8262,
+     "time": "11:30",
+     "note": "小镇很小，周一可能有店不开；车里备三明治。",
+     "v": "est"
+    },
+    {
+     "id": "hotsprings",
+     "name": "Hot Springs Resort & Spa 矿泉浴池",
+     "cat": "spa",
+     "lat": 35.89554,
+     "lon": -82.82538,
+     "time": "12:30",
+     "note": "官网 FAQ：周一至周四 12:00–19:45（已核实，官网说会随天气调整）。4 人一池选 Signature：18:00 前 $125/小时（官网价，第三方报价偏低，已核实）；或两个 Standard 各 $55。全额预付，7 天内取消有限制，48 小时内不能改。须 18 岁以上预订。",
+     "v": "ok",
+     "src": "https://www.nchotsprings.com/mineral-baths/"
+    },
+    {
+     "id": "br1",
+     "name": "Blowing Rock 入住",
+     "cat": "hotel",
+     "lat": 36.13502,
+     "lon": -81.67779,
+     "time": "16:15",
+     "note": "13:45 出发：Mars Hill → US-19E（Spruce Pine）→ Linville → US-221。约 2.5 小时山路（估计）。蓝岭公园大道这一带多段关闭（NPS 12/17 状态），导航若引你上 Parkway 一律拒绝。",
+     "v": "ok",
+     "src": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm"
+    }
+   ],
+   "alt": "温泉订不到或临时关闭：早上先去 Asheville 的 Shoji Spa（户外私人热水池，需预约；价格约 $90/人/小时，估计），11:00 直接北上 Blowing Rock（I-26 → I-40 → US-221，约 2 小时）。下雨：跳过步道，温泉照泡。"
+  },
+  {
+   "date": "2026-12-22",
+   "dow": "周二",
+   "short": "Grandfather Mountain",
+   "title": "Grandfather Mountain：一英里高的吊桥，下午 Blowing Rock 小镇",
+   "sleep": "Blowing Rock（第 2 晚）",
+   "notes": [
+    "必须网上预约时段（已核实）",
+    "前一晚 + 早上打 828-733-4337 问开没开",
+    "走 US-221，Parkway 这段关闭"
+   ],
+   "stops": [
+    {
+     "id": "br2a",
+     "name": "Blowing Rock 出发",
+     "cat": "hotel",
+     "lat": 36.13502,
+     "lon": -81.67779,
+     "time": "09:00",
+     "note": "US-221 往南约 30 分钟（估计）。",
+     "v": "est"
+    },
+    {
+     "id": "gm",
+     "name": "Grandfather Mountain 入口",
+     "cat": "park",
+     "lat": 36.08502,
+     "lon": -81.84624,
+     "time": "09:30",
+     "note": "冬季 9:00–17:00，15:30 停售，步道 16:00 关（已核实）。成人 $25 / $30 / $35（按日期档，另加税费，已核实）。上山车道很陡、很弯。",
+     "v": "ok",
+     "src": "https://grandfather.com/winter-visits/"
+    },
+    {
+     "id": "bridge",
+     "name": "Mile High Swinging Bridge + 动物园区",
+     "cat": "sight",
+     "lat": 36.095,
+     "lon": -81.83225,
+     "time": "10:15",
+     "note": "海拔约 1,600 米，风大、比镇上冷很多。吊桥在雷电、大风、结冰时关闭；山“半关”时吊桥不开，现场可买折扣票（已核实）。Bridge Trail 看当天开放情况。",
+     "v": "ok",
+     "src": "https://grandfather.com/swinging-bridge/"
+    },
+    {
+     "id": "brtown",
+     "name": "Blowing Rock 小镇主街",
+     "cat": "shop",
+     "lat": 36.134,
+     "lon": -81.678,
+     "time": "14:30",
+     "note": "逛街、喝咖啡、圣诞装饰。晚饭在镇上，周二部分餐厅休息，Rosemary 提前看。",
+     "v": "est"
+    }
+   ],
+   "alt": "Grandfather 因天气全关：改 Valle Crucis 老 Mast General Store（百年杂货铺）+ Boone 市区；或把 Grandfather 挪到 12/23 早上 9:00（上山 3 小时，13:00 出发去 Durham，Duke 改到 12/24）。"
+  },
+  {
+   "date": "2026-12-23",
+   "dow": "周三",
+   "short": "→ Durham + Chapel Hill",
+   "title": "下山去三角区：Duke 校园 → UNC Chapel Hill",
+   "sleep": "RDU 机场附近（第 1 晚）",
+   "notes": [
+    "Durham 日落 17:34（已核实）",
+    "Duke Chapel 12/23 白天开放时间未核实，先打电话",
+    "今天约 3.5 小时车程"
+   ],
+   "stops": [
+    {
+     "id": "br3",
+     "name": "Blowing Rock 退房出发",
+     "cat": "hotel",
+     "lat": 36.13502,
+     "lon": -81.67779,
+     "time": "08:30",
+     "note": "US-421 → I-40 → I-85，约 3.5 小时（OSRM 估算）。第一个小时还是山路，有结冰就慢开。",
+     "v": "est"
+    },
+    {
+     "id": "dlunch",
+     "name": "Durham 午饭（Ninth Street 一带）",
+     "cat": "food",
+     "lat": 36.0108,
+     "lon": -78.9228,
+     "time": "12:15",
+     "note": "离 Duke 东校区很近（估计）。",
+     "v": "est"
+    },
+    {
+     "id": "dukechapel",
+     "name": "Duke Chapel",
+     "cat": "sight",
+     "lat": 36.00187,
+     "lon": -78.94029,
+     "time": "13:15",
+     "note": "12/24 有平安夜礼拜（14:00、17:00、20:00、23:00），12/25 关闭（教堂日历，已核实）。12/23 白天能否参观未核实：去之前打 919-681-9488。",
+     "v": "ok",
+     "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1"
+    },
+    {
+     "id": "dukegardens",
+     "name": "Sarah P. Duke Gardens",
+     "cat": "park",
+     "lat": 36.00242,
+     "lon": -78.93281,
+     "time": "14:15",
+     "note": "免费。开放时间几个来源不一致（常见说法 9:00 到天黑），停车约 $2/小时，用 PayByPhone（估计）。冬天没什么花，主要看园林和日式池塘。",
+     "v": "est",
+     "src": "https://gardens.duke.edu"
+    },
+    {
+     "id": "oldwell",
+     "name": "UNC Chapel Hill · Old Well",
+     "cat": "sight",
+     "lat": 35.91206,
+     "lon": -79.05123,
+     "time": "16:00",
+     "note": "离 Duke 约 20 分钟。天黑前拍 Old Well 和老校区。",
+     "v": "est"
+    },
+    {
+     "id": "franklin",
+     "name": "Franklin Street 晚饭",
+     "cat": "food",
+     "lat": 35.9132,
+     "lon": -79.0558,
+     "time": "17:30",
+     "note": "学生街，放假期间人少、部分店歇业（估计）。",
+     "v": "est"
+    },
+    {
+     "id": "rduhotel1",
+     "name": "RDU 机场附近酒店（Morrisville）",
+     "cat": "hotel",
+     "lat": 35.8496,
+     "lon": -78.8253,
+     "time": "19:30",
+     "note": "离机场约 10 分钟，方便 12/25 早上。",
+     "v": "est"
+    }
+   ],
+   "alt": "如果 Grandfather 推到今天早上：13:00 出发，17:00 左右到，直接去 Chapel Hill 吃晚饭；Duke 放到 12/24 上午（Chapel 14:00 前应能看外观）。"
+  },
+  {
+   "date": "2026-12-24",
+   "dow": "周四",
+   "short": "平安夜 · 灵活日",
+   "title": "平安夜灵活日（Jasik 带队）：Raleigh 户外 + 可选平安夜礼拜",
+   "sleep": "RDU 机场附近（第 2 晚）",
+   "notes": [
+    "自然科学博物馆 12/24 关门（已核实）",
+    "很多餐厅平安夜早关 → 晚饭今天订",
+    "晚上加满油、收拾行李"
+   ],
+   "stops": [
+    {
+     "id": "ncma",
+     "name": "NC 美术馆 Museum Park（户外）",
+     "cat": "park",
+     "lat": 35.8105,
+     "lon": -78.70218,
+     "time": "10:00",
+     "note": "户外雕塑公园免费，天亮到天黑开放（已核实）。室内展馆周三至周日 10–17，但 12/24 可能关（去年 12/24–26 关，2026 年未核实，打 919-839-6262）。",
+     "v": "ok",
+     "src": "https://ncartmuseum.org/plan-your-visit/"
+    },
+    {
+     "id": "belltower",
+     "name": "NC State 钟楼 + 校园",
+     "cat": "sight",
+     "lat": 35.78614,
+     "lon": -78.6635,
+     "time": "11:45",
+     "note": "免费，外观拍照 20 分钟。",
+     "v": "est"
+    },
+    {
+     "id": "raleighlunch",
+     "name": "Raleigh 市中心午饭",
+     "cat": "food",
+     "lat": 35.7796,
+     "lon": -78.6382,
+     "time": "12:30",
+     "note": "下午早点吃，平安夜很多店 14:00–15:00 就关（估计）。",
+     "v": "est"
+    },
+    {
+     "id": "dukeeve",
+     "name": "（可选）Duke Chapel 平安夜礼拜",
+     "cat": "sight",
+     "lat": 36.00187,
+     "lon": -78.94029,
+     "time": "17:00",
+     "note": "17:00 场（教堂日历，已核实），通常坐满，提前 45 分钟到。也可以选 14:00 场。不想去就回酒店休息。",
+     "v": "ok",
+     "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1"
+    },
+    {
+     "id": "rduhotel2",
+     "name": "回酒店 · 加油 · 收行李",
+     "cat": "hotel",
+     "lat": 35.8496,
+     "lon": -78.8253,
+     "time": "19:30",
+     "note": "今晚就把油加满（圣诞早上加油站可能不开）。设好 06:15 闹钟。",
+     "v": "est"
+    }
+   ],
+   "alt": "朋友有安排就跟朋友走，这天随意。下雨：只去室内（NC 美术馆若开），或早点回酒店休息。"
+  },
+  {
+   "date": "2026-12-25",
+   "dow": "周五",
+   "short": "还车 · 回家",
+   "title": "圣诞节早上：还车，10:00 起飞",
+   "sleep": "—",
+   "notes": [
+    "07:00 出发",
+    "还车前拍里程/油表照片"
+   ],
+   "stops": [
+    {
+     "id": "rduhotel3",
+     "name": "酒店出发",
+     "cat": "hotel",
+     "lat": 35.8496,
+     "lon": -78.8253,
+     "time": "07:00",
+     "note": "约 10–15 分钟到机场还车点（估计）。",
+     "v": "est"
+    },
+    {
+     "id": "rdu2",
+     "name": "RDU · 还 Hertz → 值机",
+     "cat": "transport",
+     "lat": 35.88036,
+     "lon": -78.78724,
+     "time": "07:20",
+     "note": "Hertz 圣诞节营业时间未核实：12/18 取车时当面问，或打 919-840-4875。柜台不开就用钥匙投递箱（估计）。8:00 前值机过安检。",
+     "v": "est",
+     "src": "https://www.hertz.com/us/en/location/unitedstates/northcarolina/raleigh/rdut11"
+    }
+   ],
+   "alt": "如果 Hertz 要求更早还车：12/24 晚上还车，打车/酒店接驳去机场。"
+  }
+ ],
+ "extras": [
+  {
+   "id": "shoji",
+   "name": "Shoji Spa（Asheville）",
+   "cat": "spa",
+   "lat": 35.5463,
+   "lon": -82.49659,
+   "note": "Hot Springs 的备选：户外私人热水池 + 桑拿，需预约；约 $90/人/小时（估计）；(828) 299-0999。",
+   "tags": [
+    "#温泉备选",
+    "#要预约"
+   ]
+  },
+  {
+   "id": "mast",
+   "name": "Mast General Store（Valle Crucis 老店）",
+   "cat": "shop",
+   "lat": 36.2103,
+   "lon": -81.78156,
+   "note": "Grandfather 关闭时的备选：1883 年的乡村杂货铺，糖果桶很出片（估计）。离 Blowing Rock 约 25 分钟。",
+   "tags": [
+    "#下雪天备选",
+    "#老店"
+   ]
+  },
+  {
+   "id": "natsci",
+   "name": "NC 自然科学博物馆（Raleigh）",
+   "cat": "sight",
+   "lat": 35.78216,
+   "lon": -78.6395,
+   "note": "免费；周二至周日 10–17；12/24、12/25 关门（已核实）。只有 12/23 能去，行程紧就放弃。",
+   "tags": [
+    "#免费",
+    "#12/24关门"
+   ]
+  },
+  {
+   "id": "lakelure",
+   "name": "Lake Lure 湖边",
+   "cat": "park",
+   "lat": 35.4283,
+   "lon": -82.205,
+   "note": "Chimney Rock 旁边；Pretty Place 去不了时的补充（估计，灾后部分设施仍在修）。",
+   "tags": [
+    "#备选"
+   ]
+  }
+ ],
+ "todo": [
+  {
+   "task": "买 Biltmore 12/20 Candlelight House & Grounds 4 张",
+   "when": "今天",
+   "urgent": 3,
+   "owner": "Toby",
+   "note": "记下入屋时间（建议 17:00–18:00 场）。卖光看 12/19 晚场，见 12/20 备选。"
+  },
+  {
+   "task": "预约 Grandfather Mountain 12/22 时段 4 张",
+   "when": "今天",
+   "urgent": 3,
+   "owner": "Toby",
+   "note": "选 9:30–10:00。必须网上预约。"
+  },
+  {
+   "task": "订 Hot Springs 12/21 12:30 浴池（4 人 Signature）",
+   "when": "今天",
+   "urgent": 3,
+   "owner": "Toby",
+   "note": "官网 BOOK NOW 或 828-622-7676；全额预付，7 天内取消有限制。"
+  },
+  {
+   "task": "确认 7 晚酒店：Asheville ×3 / Blowing Rock ×2 / RDU 附近 ×2",
+   "when": "今天",
+   "urgent": 3,
+   "owner": "Toby",
+   "note": "每晚 2 Queen Beds；问清停车费。"
+  },
+  {
+   "task": "Toby 确认落地机场是 RDU",
+   "when": "今天",
+   "urgent": 3,
+   "owner": "Toby",
+   "note": "整个计划按 RDU 排。"
+  },
+  {
+   "task": "预约 Chimney Rock 12/19 12:00 时段",
+   "when": "今天",
+   "urgent": 2,
+   "owner": "Kevin",
+   "note": "$17/人；周末建议预约，不是必须。"
+  },
+  {
+   "task": "订 12/24 平安夜晚饭 + 12/23 Chapel Hill 晚饭",
+   "when": "今天",
+   "urgent": 2,
+   "owner": "Rosemary",
+   "note": "平安夜很多店早关，先找开门的。"
+  },
+  {
+   "task": "下载离线 Google 地图（Asheville / Hot Springs / Blowing Rock）",
+   "when": "今晚",
+   "urgent": 2,
+   "owner": "Kevin",
+   "note": "山里经常没信号。"
+  },
+  {
+   "task": "查 Pretty Place 12/19 开放表",
+   "when": "12/18 晚 + 12/19 早",
+   "urgent": 2,
+   "owner": "Kevin",
+   "note": "campgreenville.org/visitation-schedule"
+  },
+  {
+   "task": "Hertz：登记全部司机，问 12/25 还车方式",
+   "when": "12/18 取车时",
+   "urgent": 2,
+   "owner": "Toby",
+   "note": "拍车身照片；问有没有雪地/全季胎。"
+  },
+  {
+   "task": "建 Splitwise 群，记第一笔",
+   "when": "12/18",
+   "urgent": 1,
+   "owner": "Jasik",
+   "note": "付钱的人当场告诉 Jasik。"
+  },
+  {
+   "task": "打 Grandfather 828-733-4337 问天气",
+   "when": "12/21 晚 + 12/22 早",
+   "urgent": 1,
+   "owner": "Toby",
+   "note": "全关就执行 12/22 备选。"
+  },
+  {
+   "task": "打 Duke Chapel 919-681-9488 问 12/23 参观时间",
+   "when": "12/22",
+   "urgent": 1,
+   "owner": "Jasik",
+   "note": "顺便问 12/24 礼拜要不要领票。"
+  },
+  {
+   "task": "每天早上看 drivenc.gov + NPS Parkway 路况",
+   "when": "每天",
+   "urgent": 1,
+   "owner": "Kevin",
+   "note": "Parkway 全程不走。"
+  },
+  {
+   "task": "12/24 晚加满油",
+   "when": "12/24",
+   "urgent": 1,
+   "owner": "Rosemary",
+   "note": "圣诞早上加油站可能不开。"
+  }
+ ],
+ "phones": [
+  [
+   "Pretty Place / YMCA Camp Greenville",
+   "(864) 836-3291",
+   "草稿提供，官网页面没有列号码；以网上开放表为准",
+   "https://www.campgreenville.org/visitation-schedule"
+  ],
+  [
+   "Chimney Rock 州立公园",
+   "828-625-9611",
+   "问开放、电梯、冰雪关闭",
+   "https://www.chimneyrockpark.com/hours/"
+  ],
+  [
+   "Hot Springs Resort & Spa",
+   "828-622-7676",
+   "订浴池、确认营业",
+   "https://www.nchotsprings.com/mineral-baths/"
+  ],
+  [
+   "Grandfather Mountain 大门",
+   "828-733-4337",
+   "前一晚 + 当天早上问天气；总机 1-800-468-7325",
+   "https://grandfather.com/winter-visits/"
+  ],
+  [
+   "Duke Chapel",
+   "919-681-9488",
+   "问 12/23 参观、12/24 礼拜",
+   "https://chapel.duke.edu"
+  ],
+  [
+   "NC 美术馆",
+   "919-839-6262",
+   "问 12/24 是否开",
+   "https://ncartmuseum.org/plan-your-visit/"
+  ],
+  [
+   "Hertz RDU",
+   "919-840-4875",
+   "问 12/25 早上还车",
+   "https://www.hertz.com/us/en/location/unitedstates/northcarolina/raleigh/rdut11"
+  ],
+  [
+   "北卡路况",
+   "511",
+   "或上 drivenc.gov",
+   "https://drivenc.gov"
+  ],
+  [
+   "紧急",
+   "911",
+   "",
+   ""
+  ]
+ ],
+ "budget": {
+  "total": "四人合计约 $3,900–5,300（每人约 $1,000–1,300），全部是估计；不含机票和购物",
+  "rows": [
+   [
+    "住宿 7 晚（每晚 1 间 2 Queen）",
+    "$1,050–1,550",
+    1300,
+    "lodging"
+   ],
+   [
+    "Hertz 7 天 + 油费 + 停车",
+    "$600–850",
+    725,
+    "transport"
+   ],
+   [
+    "门票和活动",
+    "$800–1,050",
+    925,
+    "tickets"
+   ],
+   [
+    "吃饭（4 人 × 7.5 天）",
+    "$1,500–2,100",
+    1800,
+    "food"
+   ]
+  ],
+  "detail": [
+   "Biltmore Candlelight：约 $135+ × 4（估计，按日期浮动）",
+   "Grandfather：$25–35 × 4 + 税费（已核实）",
+   "Chimney Rock：$17 × 4 = $68（已核实）",
+   "Hot Springs Signature 1 小时：$125（已核实）",
+   "Pretty Place、Duke Gardens、NCMA 户外：免费"
+  ],
+  "save": [
+   "Biltmore 选非高峰时段/同价位最低档",
+   "早午饭买超市，晚饭再好好吃",
+   "Durham 两晚住机场附近，价格通常比市中心低"
+  ]
+ },
+ "packing": [
+  [
+   "穿衣（洋葱式）",
+   [
+    "保暖内衣上下各 1–2 套",
+    "抓绒或薄羽绒中间层",
+    "防风防水外套（Grandfather 山顶风很大）",
+    "帽子、手套、围巾/脖套",
+    "厚袜子多带两双"
+   ]
+  ],
+  [
+   "鞋",
+   [
+    "防滑防水徒步鞋（Chimney Rock 台阶、Lovers Leap 坡）",
+    "可选：简易鞋底冰爪（结冰步道用）"
+   ]
+  ],
+  [
+   "温泉",
+   [
+    "泳衣、拖鞋、一条毛巾（问是否提供）",
+    "装湿衣服的塑料袋"
+   ]
+  ],
+  [
+   "车上",
+   [
+    "车载充电线 + 充电宝",
+    "水、零食、三明治（Hot Springs / Chimney Rock 吃饭选择少）",
+    "纸巾/湿巾（Pretty Place 无厕所）",
+    "冰刮/除雾布（估计用得上）"
+   ]
+  ],
+  [
+   "证件和其他",
+   [
+    "驾照 + 护照（外国驾照带翻译件）",
+    "信用卡（Hertz 押金）",
+    "唇膏、护手霜（山区干冷）",
+    "常用药"
+   ]
+  ]
+ ],
+ "changes": [
+  {
+   "what": "Chimney Rock 保留“走上去、电梯下来”",
+   "why": "担心电梯停运，但官网写“电梯目前运行”。不过 12 月入口 16:30 关、Skyline 16:00 关，所以中午就进园。",
+   "src": "https://www.chimneyrockpark.com/hours/"
+  },
+  {
+   "what": "12/19 回 Asheville 改走 US-64 + Hendersonville，约 1 小时 10 分（草稿写 50 分钟）",
+   "why": "50 分钟的近路是 US-74A 经 Gerton，Helene 后在重建，单车道加夜间封路，到 2027 年才完工。",
+   "src": "https://ncdot.publicinput.com/m10634"
+  },
+  {
+   "what": "Biltmore：去掉“16:30 前入园”这条规定",
+   "why": "官网没有这条规定。12/20 是 Candlelight 日期，票包含白天园区，只要求不晚于入屋时间到。",
+   "src": "https://www.biltmore.com/help-center/candlelight-christmas-evenings/"
+  },
+  {
+   "what": "Hot Springs 温泉定在 12:30，13:45 必须出发",
+   "why": "官网周一 12:00 才开（不是上午），之后还有约 2.5 小时山路，Blowing Rock 17:1x 就天黑。",
+   "src": "https://www.nchotsprings.com/mineral-baths/"
+  },
+  {
+   "what": "Hot Springs → Blowing Rock、Blowing Rock → Grandfather 全部不走蓝岭公园大道",
+   "why": "NPS 12/17 路况：Blowing Rock 段、Grandfather 段（MP 298.5–305.1）和 Asheville 周边多段关闭。",
+   "src": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm"
+  },
+  {
+   "what": "12/24 去掉 NC 自然科学博物馆",
+   "why": "官网写 12/24、12/25 关门。改成 NCMA 户外公园 + NC State 钟楼 + 可选平安夜礼拜。",
+   "src": "https://www.naturalsciences.org/visit/hours-admission"
+  },
+  {
+   "what": "12/23 Duke Chapel 加“先打电话”",
+   "why": "12/24 有四场平安夜礼拜、12/25 关闭；12/23 白天能否参观查不到。",
+   "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1"
+  },
+  {
+   "what": "12/18 加 Morganton 中途停一次 + 晚点备案",
+   "why": "Asheville 17:19 日落，15:00 出发的话后面约 3 小时是夜路，含 Old Fort 上山段；只走 I-40。",
+   "src": "https://www.timeanddate.com/sun/usa/asheville?month=12&year=2026"
+  },
+  {
+   "what": "Grandfather 价格写成 $25/30/35 三档",
+   "why": "官网按日期分 Base/Mid/Peak 三档，另加税费；必须提前网上预约。",
+   "src": "https://grandfather.com/tickets/"
+  },
+  {
+   "what": "12/23 Blowing Rock → Durham 按 3.5 小时算（草稿 3 小时）",
+   "why": "按实际路线（US-421 → I-40 → I-85）估算约 3 小时 36 分，所以 8:30 出发、12:15 吃午饭。",
+   "src": "https://project-osrm.org/"
+  }
+ ],
+ "uncertain": [
+  "落地机场是不是 RDU（Toby 确认）",
+  "Pretty Place 12/19 是否开放（开放表 + 当天早上）",
+  "Biltmore 12/20 实际票价和剩余场次",
+  "Hot Springs 浴池营业时间（官网说随天气变）",
+  "Grandfather 12/22 天气（828-733-4337）",
+  "Duke Chapel 12/23 白天能否参观",
+  "NC 美术馆室内 12/24 是否开",
+  "Hertz 12/25 早上还车方式",
+  "Duke Gardens 冬季开放时间和停车"
+ ],
+ "tips": [
+  "日落：Asheville 17:19–17:22，Durham 17:32–17:35（已核实）。山路尽量天黑前开完。",
+  "蓝岭公园大道这几天大段关闭，整个行程不上 Parkway。",
+  "山区常没信号：提前下载离线地图，Kevin 手机做主导航。",
+  "晚上和清晨山路有鹿，还可能有暗冰（尤其桥面和背阴弯道）。",
+  "Grandfather 山顶比镇上冷 5–8°C 还刮大风；Asheville 12 月白天约 5–10°C、夜里零下（估计）。",
+  "餐厅小费 18–20%；标价不含税。",
+  "平安夜下午很多店早关，圣诞当天几乎全关。",
+  "Pretty Place 冬天没有厕所，出发前解决。"
+ ],
+ "team": {
+  "intro": "像上次 Florida 一样，每人管一块，在自己那块说了算；有冲突先保时间节点和天黑前到。",
+  "roles": [
+   {
+    "name": "Toby",
+    "title": "负责人 / 主司机 / 预订",
+    "owns": [
+     "所有预订：Biltmore、Grandfather、温泉、酒店",
+     "每天几点出发、最终拍板",
+     "主驾驶"
+    ],
+    "do": [
+     "今天把 3 个“今天”预订全部搞定",
+     "每天早上在群里发：出发时间 + 第一站",
+     "12/21 晚打 Grandfather 问天气",
+     "12/18 取车时问清 12/25 还车"
+    ]
+   },
+   {
+    "name": "Rosemary",
+    "title": "餐饮 / 副司机",
+    "owns": [
+     "每顿去哪吃",
+     "车上零食、水、三明治",
+     "长途和 Toby 轮流开（12/18、12/23）"
+    ],
+    "do": [
+     "前一晚确认第二天每顿饭（营业、订位）",
+     "订 12/24 平安夜晚饭",
+     "Hot Springs、Chimney Rock 备好干粮",
+     "12/24 晚加满油"
+    ]
+   },
+   {
+    "name": "Kevin",
+    "title": "导航 / 停车 / 路况",
+    "owns": [
+     "每段导航和路线",
+     "停车点",
+     "路况：drivenc.gov、NPS Parkway"
+    ],
+    "do": [
+     "今晚下载离线地图",
+     "每天早上看路况，拒绝任何上 Parkway 的路线",
+     "12/18 晚和 12/19 早查 Pretty Place 开放表",
+     "预约 Chimney Rock 时段"
+    ]
+   },
+   {
+    "name": "Jasik",
+    "title": "钱 / 每日清单 / 12/24 带队",
+    "owns": [
+     "Splitwise 记所有花费",
+     "每天出门清单",
+     "每晚发第二天安排",
+     "12/24 平安夜那天带队"
+    ],
+    "do": [
+     "谁付钱当场告诉他：付款人、金额、几人分",
+     "出门前念一遍：手机、充电宝、钱包证件、手套帽子、水",
+     "每晚在群里发：起床时间、出发时间、要带什么",
+     "12/24：叫起床、定午饭、问大家去不去礼拜"
+    ]
+   }
+  ],
+  "rules": [
+   "天黑前到住处，优先于多看一个景点",
+   "天气不好就用当天备选，不硬上",
+   "司机不喝酒（Biltmore 酒庄品酒司机跳过）"
+  ]
+ }
+}

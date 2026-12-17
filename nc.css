@@ -1,0 +1,25 @@
+/* NC trip overrides on top of the Florida template */
+:root{--ocean:#2f5d50;--ink:#1d2f33;--muted:#44575a;--sand:#f5f6f3}
+.hero{background:radial-gradient(ellipse at 88% 8%,#f3dcc2 0,transparent 45%),linear-gradient(125deg,#dce8ea,#e8ece2 55%,#f1e6d6)}
+.assume{max-width:820px;font-size:14px;background:#fff8e6;border-left:4px solid #d68910;padding:10px 14px;border-radius:8px}
+.stop-row{display:flex;flex-direction:column;gap:4px}
+.stop-button{grid-template-columns:1fr}
+.stop-links{padding:0 9px}
+.vtag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;text-decoration:none}
+.vtag.ok{background:#e3f2e8;color:#1e5e37}
+.vtag.est{background:#fdf0dc;color:#7a4a12}
+.todo-item.u3{border-left:5px solid #c0392b}.todo-item.u2{border-left:5px solid #d68910}.todo-item.u1{border-left:5px solid #9aa5a1}
+.urg{display:inline-block;font-size:13px;font-weight:800;border-radius:5px;padding:1px 7px;margin-right:6px;color:#fff}
+.urg.u3{background:#c0392b}.urg.u2{background:#b9770e}.urg.u1{background:#5f6b68}
+.changes{padding-left:22px;display:grid;gap:12px}
+.changes li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px}
+.changes li p{margin:6px 0;color:var(--muted)}
+.uncertain{margin-top:18px;border-left:5px solid #d68910}
+.phones table td a.tel{font-weight:800;white-space:nowrap}
+.phones{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.packing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.packing .panel ul{margin:0}
+.team-card h4{margin:12px 0 4px;font-size:14px}
+details[open] summary{margin-bottom:4px}
+@media(max-width:1000px){.packing{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.packing{grid-template-columns:1fr}.phones th:nth-child(3),.phones td:nth-child(3){font-size:13px}}

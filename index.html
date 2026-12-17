@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2f5d50">
+<meta name="description" content="北卡山区 + 三角区 12/18–12/25：每日行程、地图、预订清单、电话、打包、预算。">
+<meta property="og:title" content="北卡山区 + 三角区 · 12/18–12/25">
+<meta property="og:description" content="7 晚 · 4 人 · Asheville / Blowing Rock / Durham。每日行程、备选方案和今天要订的东西。">
+<title>北卡山区 + 三角区 · 12/18–12/25</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dash.css">
+<link rel="stylesheet" href="nc.css">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<a class="skip" href="#timeline">跳到每日行程</a>
+
+<div class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#top">🏔️ <span>北卡山区之旅</span></a><span class="muted small" id="updated-top"></span></div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <p class="eyebrow">山 · 雾 · 圣诞灯</p>
+  <h1 id="title">北卡山区 + 三角区</h1>
+  <p id="subtitle"></p><p id="dates" class="date-range"></p>
+  <p id="assume" class="assume"></p>
+  <div id="people" class="people"></div>
+  <div class="hero-cta">
+    <a class="btn primary" href="#todo-section">今天要订的 ⚠️</a>
+    <a class="btn" href="#journey">路线地图</a>
+    <a class="btn ghost" href="#changes-section">我们改了什么</a>
+  </div>
+</div></header>
+
+<nav class="section-nav" aria-label="Sections"></nav>
+
+<main class="wrap"><p id="status" role="status">载入中…</p>
+
+<section id="todo-section" class="reveal"><div class="section-heading"><div><p class="eyebrow">明天就出发</p><h2>待办 / 预订清单</h2></div><span id="todo-count" aria-live="polite"></span></div><div id="todo" class="todo-list"></div><p class="muted small">勾选状态只存在你这台手机/电脑的浏览器里。</p></section>
+
+<section id="dashboard-section" class="reveal">
+  <div class="section-heading"><div><p class="eyebrow">一眼看全程</p><h2>总览</h2></div></div>
+  <div id="kpis" class="kpis"></div>
+  <div class="dash-grid">
+    <div class="panel"><h3>每天开车距离（公里，路线估算）</h3><div id="drive-chart" class="bar-chart"></div></div>
+    <div class="panel"><h3>预算结构（估计，美元）</h3><div id="budget-donut" class="donut-wrap"></div></div>
+    <div class="panel"><h3>待办进度（按负责人）</h3><div id="task-progress"></div></div>
+  </div>
+</section>
+
+<section id="gantt-section" class="reveal">
+  <div class="section-heading"><div><p class="eyebrow">时间线</p><h2>甘特图</h2></div></div>
+  <div class="panel"><h3>旅程阶段（8 天）</h3><div id="gantt-phase" class="gantt"></div></div>
+  <div class="panel" style="margin-top:16px">
+    <div class="gantt-head"><h3>每日时间表</h3><div id="gantt-tabs" class="gantt-tabs"></div></div>
+    <div id="gantt-day" class="gantt"></div>
+    <p class="muted small">深色区域 = 日落以后。点色条，地图飞到那个站点。</p>
+  </div>
+</section>
+
+<section id="journey" class="journey" aria-label="路线">
+  <div class="map-column"><div class="map-panel">
+    <div class="section-heading"><div><p class="eyebrow">全程不走蓝岭公园大道</p><h2>路线地图</h2></div>
+      <div class="map-actions"><label class="follow"><input id="follow-toggle" type="checkbox" checked> <span>滚动联动</span></label><button id="reset-map" type="button">查看全程</button></div></div>
+    <div class="map-shell"><div id="map" aria-label="地图"></div><button id="map-lock" type="button" aria-pressed="false">点击地图解锁拖动</button><div id="map-hud" class="map-hud" hidden></div></div>
+    <details id="map-legend" class="map-legend" open><summary>每日路线图例</summary><div id="legend-items"></div></details>
+    <div class="map-tools"><label><input id="extras-toggle" type="checkbox"> <span>显示备选地点</span></label><span>路线为 OSRM 估算的开车路线</span></div>
+    <p id="map-status" role="status"></p>
+  </div></div>
+  <div id="day-selector" class="day-selector"></div>
+  <div id="timeline" class="timeline" tabindex="-1">
+    <div class="section-heading"><div><p class="eyebrow">每站都标了 已核实 / 估计</p><h2>每日行程</h2></div><span id="day-count"></span></div>
+    <div id="days"></div>
+  </div>
+</section>
+
+<section id="changes-section" class="reveal"><div class="section-heading"><div><p class="eyebrow">对照 Toby 的草稿</p><h2>我们改了什么</h2></div></div><ol id="changes" class="changes"></ol>
+  <div class="panel uncertain"><h3>还没确定、要打电话/查网站的</h3><ul id="uncertain"></ul></div></section>
+
+<section id="phones-section" class="reveal"><div class="section-heading"><div><p class="eyebrow">存进手机</p><h2>电话</h2></div></div><div id="phones" class="phones"></div></section>
+
+<section id="team-section" class="reveal"><div class="section-heading"><div><p class="eyebrow">和 Florida 一样</p><h2>团队分工</h2></div></div><div id="team"></div></section>
+
+<section id="extras-section" class="reveal"><div class="section-heading"><div><p class="eyebrow">计划 B</p><h2>备选地点</h2></div></div><div id="extras" class="extras-grid"></div></section>
+
+<section id="packing-section" class="reveal"><div class="section-heading"><div><p class="eyebrow">山区冬天</p><h2>打包清单</h2></div></div><div id="packing" class="packing"></div></section>
+
+<section id="budget-section" class="reveal">
+  <div class="section-heading"><div><p class="eyebrow">全部是估计</p><h2>预算（4 人）</h2></div></div>
+  <div class="budget-layout"><div id="budget" class="panel"></div><div id="budget-detail" class="panel"></div></div>
+</section>
+
+<section id="tips-section" class="reveal"><div class="section-heading"><h2>注意事项</h2></div><ul id="tips" class="tips"></ul></section>
+</main>
+
+<footer class="wrap"><p>地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · 路线 <a href="https://project-osrm.org/" target="_blank" rel="noopener noreferrer">OSRM</a> 估算 · 没有使用照片</p><p>“已核实”= 2026-12-17 在官网看到；“估计”= 我们的估计或第三方信息，出发前再确认。最后更新：<time id="updated" datetime="2026-12-17">2026-12-17</time></p></footer>
+
+<div id="nav-hotzone" aria-hidden="true"></div>
+<nav id="navigator" aria-label="导航"><div class="nav-title">导航</div><ol id="nav-list"></ol></nav>
+<button id="nav-fab" type="button" aria-controls="navigator" aria-expanded="false">☰</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">请开启 JavaScript。</p></noscript>
+</body></html>
