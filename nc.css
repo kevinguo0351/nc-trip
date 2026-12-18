@@ -23,3 +23,33 @@
 details[open] summary{margin-bottom:4px}
 @media(max-width:1000px){.packing{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.packing{grid-template-columns:1fr}.phones th:nth-child(3),.phones td:nth-child(3){font-size:13px}}
+
+/* 📖 阅读 */
+details.read{border-top:0;padding-top:0;margin:2px 9px 0;font-size:14px}
+details.read>summary{font-size:13px;padding:4px 0;list-style-position:inside}
+.read-body{background:#f6f4ec;border-left:3px solid var(--day-color,var(--ocean));border-radius:10px;padding:10px 14px;margin-top:4px;color:var(--ink);overflow-wrap:anywhere}
+.read-h{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--ocean);margin:8px 0 2px}
+.read-h:first-child{margin-top:2px}
+.read-story{font-size:14px;line-height:1.8;color:var(--ink)!important;margin:2px 0 6px}
+.read-see{margin:2px 0 6px;padding-left:20px;font-size:14px;line-height:1.75}
+.read-see li{margin:3px 0}
+.read-src{font-size:12px;color:var(--muted)!important;margin:6px 0 0}
+.read-src a{color:var(--muted);white-space:nowrap}
+.read-teaser{font-size:13px;color:var(--muted);background:#f6f4ec;border-radius:6px;padding:4px 8px}
+.reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:10px}
+.read-day{background:#fff;border:1px solid var(--line);border-top:5px solid var(--day-color);border-radius:16px;padding:16px 18px;min-width:0}
+.read-day h3{font-size:16px;margin:0 0 6px}.read-day h3 a{text-decoration:none}
+details.read-item{margin:0;border-top:1px solid var(--line);padding:4px 0}
+details.read-item>summary{font-size:15px;color:var(--ink);padding:8px 0}
+.read-map{margin:8px 0 4px}.read-map button{font-size:13px}
+.sh-read{margin:14px 0 6px;border-top:1px solid var(--line);padding-top:10px}
+.sh-read h4{margin:0 0 6px;font-size:15px}
+@media(max-width:1000px){.reading{grid-template-columns:1fr}}
+@media(max-width:760px){.read-day{padding:12px 14px}.read-story,.read-see{font-size:15px}.read-src a{white-space:normal}}
+details.read>summary{list-style:none}
+details.read>summary::-webkit-details-marker{display:none}
+details.read>summary::after{content:"▸";margin-left:auto;padding-left:10px;color:var(--muted);font-size:13px;transition:transform .15s}
+details.read[open]>summary::after{transform:rotate(90deg)}
+details.read:not(.read-item)>summary{display:flex;align-items:center;gap:4px}
+details.read:not(.read-item)>summary::after{margin-left:6px;padding-left:0}
+details.read-item>summary{display:flex;align-items:center}

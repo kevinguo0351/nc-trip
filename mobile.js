@@ -1,7 +1,7 @@
 'use strict';
 /* 手机层（≤760px）：底部标签栏、底部弹层、全屏地图 + 可滑动站点卡片、返回键支持、震动反馈、电话链接。
    依赖 app.js 的全局变量：trip, routes, map, markers, selected, selectDay, hot, driving, duration,
-   shortDate, esc, emoji, vtag, programmaticUntil, ganttDay, renderGanttDay, extraLayer, motion, desktop。 */
+   shortDate, esc, emoji, vtag, hasRead, readBody, programmaticUntil, ganttDay, renderGanttDay, extraLayer, motion, desktop。 */
 (() => {
 const mq = matchMedia('(max-width:760px)');
 const isM = () => mq.matches;
@@ -116,7 +116,8 @@ function stopSheet(key) {
     <div class="sh-actions">
       <a class="btn primary" href="${gmaps(s)}" target="_blank" rel="noopener noreferrer">🧭 导航去这里</a>
       <button type="button" class="btn" data-sh-map="${key}">🗺️ 在地图上看</button>
-    </div>${pager}
+    </div>
+    ${hasRead(s) ? `<section class="sh-read"><h4>📖 阅读：底蕴和看点</h4>${readBody(s)}</section>` : ''}${pager}
     <p class="sh-hint muted small">左右滑动换站 · 下拉关闭</p>`;
   openSheet(html, 'stop');
   if (!extra) { $$('.stop-button.hot').forEach(b => b.classList.remove('hot')); document.querySelector(`.stop-button[data-stop="${key}"]`)?.classList.add('hot'); }

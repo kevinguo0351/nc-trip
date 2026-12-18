@@ -97,7 +97,16 @@
      "lon": -81.6848,
      "time": "18:30",
      "note": "开了约 3.5 小时，休息吃饭、加满油、上厕所，再走最后 1 小时多的山段。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Burke 县的县城，1777 年建镇，名字来自独立战争里的将军 Daniel Morgan，是北卡西部第一个特许设立的城镇。小镇正好卡在蓝岭山脚，过了这里，I-40 就开始爬山了。",
+      "see": [
+       "老 Burke 县法院（1833–35 年建，圆顶是 1901 年加的）在市中心广场上，吃完饭可以绕过去看一眼"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Morganton,_North_Carolina"
+      ]
+     }
     },
     {
      "id": "avl1",
@@ -107,7 +116,17 @@
      "lon": -82.5515,
      "time": "20:15",
      "note": "全程约 385 km，纯开车约 4 小时 50 分（OSRM 估算，不含堵车），加取车和停站，20:00 后到（估计）。到了就休息。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Asheville 是北卡山区最大的城市，海拔约 650 米，被群山围着。大萧条后几十年没钱拆旧楼，反而把 1920 年代的 Art Deco 市中心原样留了下来。2024 年 9 月飓风 Helene 让全城停水好几周，如今大部分商家已经回来了。",
+      "see": [
+       "市政厅（Douglas Ellington 设计）是 Art Deco 的代表",
+       "Grove Arcade 被称为全美最早的室内商场之一"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Asheville,_North_Carolina"
+      ]
+     }
     }
    ],
    "alt": "航班晚点超过 1.5 小时：当晚就住 Hickory/Morganton，别摸黑开山路；12/19 早 7:00 出发直接去 Pretty Place（约 1.5–2 小时）。路面结冰：查 drivenc.gov，必要时同样中途住下。"
@@ -166,7 +185,20 @@
      "time": "09:05",
      "note": "免费；白天开放，但有婚礼/活动时不开放，周六最常被订。开放表提前约 2 周公布，官方要求当天也再查一次。2026 指南：12/1–3/15 现场无厕所（官网另一页写有流动厕所，两处不一致，按没有准备）。山顶比 Asheville 冷、风大。",
      "v": "ok",
-     "src": "https://www.campgreenville.org/pretty-place"
+     "src": "https://www.campgreenville.org/pretty-place",
+     "read": {
+      "story": "正式名字叫 Fred W. Symmes Chapel，1941 年建成，在南卡 YMCA Camp Greenville 营地的 Stone Mountain 山顶，海拔约 975 米（3,200 英尺）。Symmes 先生把它捐给营地，后来大家都叫它 Pretty Place——就因为太好看。它是一座开放式礼拜堂：没有前墙，一排排长椅面对一个十字架，十字架后面就是一层层的蓝岭山脉。飓风 Helene 掀掉了一半屋顶、伤了梁，但十字架没事，教堂 2025 年 1 月 3 日修好重开。每年来的人大约 30 万，周末常被婚礼订满。",
+      "see": [
+       "坐到最后一排往前拍：拱形屋顶框住十字架，后面是一层叠一层的山——这是这里最经典的构图",
+       "走到十字架旁边往下看，早上的侧光最柔",
+       "留意新修的屋顶和梁——那是 Helene 之后补上的",
+       "这里是营地，安静点；冬天山顶风大，帽子手套带上"
+      ],
+      "src": [
+       "https://www.campgreenville.org/pretty-place",
+       "https://en.wikipedia.org/wiki/Fred_W._Symmes_Chapel"
+      ]
+     }
     },
     {
      "id": "crlunch",
@@ -177,7 +209,18 @@
      "time": "11:10",
      "note": "Pretty Place → Hendersonville → US-64 东行，约 1 小时 20 分（US-64 已于 2026 年 3 月全线恢复）。小镇还在灾后施工，停车位少，店可能不多，备点零食。",
      "v": "est",
-     "src": "https://www.chimneyrockpark.com/info-and-tickets/"
+     "src": "https://www.chimneyrockpark.com/info-and-tickets/",
+     "read": {
+      "story": "Chimney Rock 小镇沿着 Rocky Broad 河挤在峡谷里。Helene 的洪水几乎把整条主街冲掉：镇上原有 44 家店全部受损，15 家彻底没了。从 2025 年 7 月开始陆续重开，据 2026 年春的当地报道，营业的大约恢复到灾前一半，河岸加固和街道重建还在进行。你们在这里吃一顿饭、买点东西，就是在帮它恢复。",
+      "see": [
+       "看河边新砌的护岸和临时桥，能直观感受洪水有多大",
+       "店少，开着的就是好的——吃完记得给小费"
+      ],
+      "src": [
+       "https://www.mcgillassociates.com/blog/2026/04/22/chimney-rocks-recovery/",
+       "https://carolinapublicpress.org/76037/hickory-nut-gorge-lake-lure-chimney-rock-recovering-two-years-after-helene/"
+      ]
+     }
     },
     {
      "id": "chimney",
@@ -188,7 +231,21 @@
      "time": "12:00",
      "note": "成人 $17（已核实）。11–12 月入口 8:30–16:30，园区 18:00 关；Skyline 步道 16:00 关，瀑布步道 17:00 关（已核实）。官网写电梯“目前运行”（已核实），所以可以爬 499 级台阶上去（约 25 分钟），坐电梯下来；当天以现场为准。周末建议网上预约 1 小时时段。",
      "v": "ok",
-     "src": "https://www.chimneyrockpark.com/hours/"
+     "src": "https://www.chimneyrockpark.com/hours/",
+     "read": {
+      "story": "那根“烟囱”是一块约 96 米（315 英尺）高的片麻岩独石，岩石本身有 5 亿年左右的历史。1902 年 Morse 兄弟买下这片山，家族私营了一百多年，2007 年卖给北卡州。1947 年起，工人用约 8 吨炸药在岩石里炸出隧道和一口 79 米（258 英尺，号称 26 层楼）的竖井，1949 年 5 月电梯开通。1992 年电影《最后的莫希干人》最后大约 17 分钟在这里和 Hickory Nut 峡谷拍摄，结尾悬崖上的决斗就在瀑布顶上。Helene 冲毁了公园唯一的进出桥，公园关了 9 个月，2025 年 6 月 27 日重开。",
+      "see": [
+       "烟囱顶上的观景台：往东看 Lake Lure 湖和整条峡谷",
+       "Hickory Nut Falls 瀑布，落差约 123 米（404 英尺）——就是电影结尾决斗的那个瀑布顶",
+       "Skyline 步道去 Exclamation Point（感叹号岩，约 756 米），据说电影里鹰巢那段在这附近拍",
+       "电梯：坐的时候想想这口井是 1940 年代用炸药一点点炸出来的"
+      ],
+      "src": [
+       "https://www.chimneyrockpark.com/about-us/history/",
+       "https://en.wikipedia.org/wiki/Chimney_Rock_State_Park",
+       "https://www.ncparks.gov/state-parks/chimney-rock-state-park/press-release/CHRO-Reopening-June27"
+      ]
+     }
     },
     {
      "id": "avl2b",
@@ -224,7 +281,19 @@
      "lon": -82.56634,
      "time": "10:30",
      "note": "慢慢起床。艺术家工作室聚集区，周日部分店晚开（估计）。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "River Arts District 沿着 French Broad 河东岸，原来是铁路和工厂区（铁路 1880 年修到这里）。1916 年大洪水把工业冲走，留下一排排空仓库，1970 年代起艺术家搬进来，慢慢成了几百位艺术家的工作室聚集区。Helene 的洪水又一次淹了这里，大约八成的工作室和建筑受损；到 2025 年秋，多数店已经重开，当地叫它“RAD 复兴”。",
+      "see": [
+       "Cotton Mill Studios：1887 年的老纱厂，1995 年被纵火烧过，2002 年修好，2026 年 9 月又住满了艺术家",
+       "Lift Studios 在一栋 1907 年的老 Nabisco 饼干厂楼里",
+       "进工作室可以看艺术家现场做陶、吹玻璃、画画——想拍人先问一句"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/River_Arts_District",
+       "https://www.wyff4.com/article/asheville-cotton-mill-studios-helene-recovery/73707202"
+      ]
+     }
     },
     {
      "id": "antler",
@@ -235,7 +304,18 @@
      "time": "13:00",
      "note": "Candlelight 票都包含白天园区：花园、温室、Antler Hill 村和酒庄、商店（已核实）。酒庄有免费品酒（估计），司机别喝。",
      "v": "ok",
-     "src": "https://www.biltmore.com/things-to-do/events/christmas/candlelight-christmas-evenings/"
+     "src": "https://www.biltmore.com/things-to-do/events/christmas/candlelight-christmas-evenings/",
+     "read": {
+      "story": "Antler Hill 村 2010 年开放，是 Biltmore 庄园里的小村子，有餐厅、商店和农场。酒庄更早：1985 年由庄园原来的奶牛场谷仓改建，现在号称全美游客最多的酒庄。Vanderbilt 当年建庄园时就想让它自给自足，农场、奶场、林场一应俱全——酒庄就是这种“庄园经济”的延续。",
+      "see": [
+       "酒庄的建筑原来是奶牛场，看看老谷仓的结构",
+       "免费品酒（司机别喝），可以买一瓶当伴手礼"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Biltmore_Estate",
+       "https://www.biltmore.com/things-to-do/events/christmas/candlelight-christmas-evenings/"
+      ]
+     }
     },
     {
      "id": "gardens",
@@ -245,7 +325,20 @@
      "lon": -82.5507,
      "time": "15:00",
      "note": "冬天花园以温室为主。16:30 后天快黑，转室内。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "花园由 Frederick Law Olmsted 设计——就是设计纽约中央公园的那位，这是他晚年的大项目之一。Vanderbilt 请他把一片被砍秃了的山林改造成庄园。Olmsted 说服他把大部分土地变成森林，1898 年庄园里办起了全美第一所林学院（Biltmore Forest School），所以这里也被叫作“美国林业的发源地”。1914 年 Vanderbilt 去世后，遗孀 Edith 把约 8.7 万英亩林地卖给联邦政府，成了 1916 年设立的 Pisgah 国家森林的核心。",
+      "see": [
+       "Walled Garden（围墙花园）一直走到底就是温室，冬天花不多但温室里是绿的",
+       "温室里有一套高架的小火车模型，别错过",
+       "从花园往回看 Biltmore House 的侧面，是拍主楼的好角度",
+       "天黑前注意时间：16:30 以后转室内"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Biltmore_Estate",
+       "https://www.biltmore.com/blog/biltmore-the-birthplace-of-american-forestry/"
+      ]
+     }
     },
     {
      "id": "biltmore",
@@ -256,7 +349,21 @@
      "time": "17:30",
      "note": "按票面入屋时间准时到（官方只说“不晚于入屋时间”，没有 16:30 入园的硬规定）。票价随日期浮动，约 $135 起/成人（估计，以官网为准）。12/24 不开夜场。部分票种白天部分可改到第二天用（已核实）。",
      "v": "ok",
-     "src": "https://www.biltmore.com/help-center/candlelight-christmas-evenings/"
+     "src": "https://www.biltmore.com/help-center/candlelight-christmas-evenings/",
+     "read": {
+      "story": "Biltmore House 是铁路大亨家族的 George W. Vanderbilt II 建的法式城堡，1889 年开工、1895 年完工，那年平安夜第一次对家人朋友开门。建筑师 Richard Morris Hunt，园林 Frederick Law Olmsted。250 个房间、65 个壁炉，至今是全美最大的私人住宅，仍归 Vanderbilt 后代所有，1930 年起对外开放。Candlelight Christmas 夜场就是在还原 1895 年那个第一次圣诞：屋里点烛光、挂满装饰。Helene 后庄园 2024 年 11 月 2 日重开，主楼基本没受损。",
+      "see": [
+       "Banquet Hall（宴会厅）：拱顶高约 21 米（70 英尺），每年圣诞在这里立一棵巨大的冷杉圣诞树——今晚的主角",
+       "Library（图书馆）：一万多册书、八种语言；抬头看天花板的《曙光女神的战车》，是从威尼斯一座宫殿搬来的",
+       "Winter Garden：入口旁的八角形玻璃顶花房",
+       "地下室有室内泳池（当年就有水下照明）和保龄球道——看你们的路线是否经过",
+       "出门回头看：烛光里的城堡正面是今晚最好的照片"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Biltmore_Estate",
+       "https://www.biltmore.com/help-center/candlelight-christmas-evenings/"
+      ]
+     }
     },
     {
      "id": "avl3",
@@ -318,7 +425,19 @@
      "time": "09:45",
      "note": "从 Silvermine 停车场出发，约 2.6 km，有陡坡，俯瞰 French Broad 河。阿巴拉契亚步道就从小镇主街穿过。出发前看林务局 Helene 关闭公告。",
      "v": "est",
-     "src": "https://www.fs.usda.gov/r08/northcarolina/recreation/hot-springs-area"
+     "src": "https://www.fs.usda.gov/r08/northcarolina/recreation/hot-springs-area",
+     "read": {
+      "story": "Lovers Leap 是 Hot Springs 镇边一块悬在 French Broad 河上的岩石，环线一半走的就是阿巴拉契亚步道（AT）——那条从佐治亚一直通到缅因州、约 3,500 公里的长步道。名字来自一个 20 世纪初流传的浪漫传说：一位原住民姑娘（传说叫 Mist-on-the-Mountain）的爱人被杀，她从这块岩石上跳了下去。这类“情人跳崖”故事在美国很多地方都有，多半是文学加工，听听就好。",
+      "see": [
+       "Lovers Leap 岩上俯瞰 French Broad 河和 Hot Springs 小镇，是这条线最好的照片",
+       "看树上的白色长方形油漆标记（white blaze）——那就是 AT 的路标，跟着它就是在走 AT",
+       "起点在河边桥下，Helene 后桥和台阶有改动，跟着现场指示走"
+      ],
+      "src": [
+       "https://www.romanticasheville.com/lovers_leap_hike.htm",
+       "https://www.fs.usda.gov/r08/northcarolina/recreation/hot-springs-area"
+      ]
+     }
     },
     {
      "id": "hslunch",
@@ -328,7 +447,17 @@
      "lon": -82.8262,
      "time": "11:30",
      "note": "小镇很小，周一可能有店不开；车里备三明治。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Hot Springs 是阿巴拉契亚步道上少有的“步道直接穿过主街”的小镇：AT 沿着主街走，然后过桥跨过 French Broad 河。所以春夏这里满是背着大包的徒步者，冬天人少很多。2024 年 Helene 的洪水淹了整个小镇和历史街区，到现在还在恢复。",
+      "see": [
+       "在主街上找 AT 的白色路标，走一小段就算“走过 AT”了",
+       "过河的那座桥就是 AT 的一部分"
+      ],
+      "src": [
+       "https://www.hotspringsnc.org/about/history/"
+      ]
+     }
     },
     {
      "id": "hotsprings",
@@ -339,7 +468,19 @@
      "time": "12:30",
      "note": "官网 FAQ：周一至周四 12:00–19:45（已核实，官网说会随天气调整）。4 人一池选 Signature：18:00 前 $125/小时（官网价，第三方报价偏低，已核实）；或两个 Standard 各 $55。全额预付，7 天内取消有限制，48 小时内不能改。须 18 岁以上预订。",
      "v": "ok",
-     "src": "https://www.nchotsprings.com/mineral-baths/"
+     "src": "https://www.nchotsprings.com/mineral-baths/",
+     "read": {
+      "story": "这里的泉水一出地面就有 37–38°C（100°F 以上），原住民最早在这里泡澡、举行仪式。1778 年就有白人来“疗养”，1837 年建起了 350 间房的 Warm Springs 大酒店，后来烧了；1886 年又发现一处更热的泉，镇名从 Warm Springs 改成 Hot Springs，同年建起 Mountain Park 大酒店，有 16 个大理石浴池。最离奇的一段在一战：1917 年美国政府租下酒店，关押了两千多名被扣押的德国商船船员。他们用漂流木和铁皮罐头在河边盖了一座巴伐利亚风格的小村，有房子、教堂，还有旋转木马，周日乐队给镇民演奏。2024 年 Helene 的洪水卷走了度假村 17 个浴池里的 13 个，2025 年春浴池重开。",
+      "see": [
+       "浴池就在河边，泡的时候能听到水声",
+       "留意新建的浴池和还在修的设施——这是灾后才重建起来的"
+      ],
+      "src": [
+       "https://www.hotspringsnc.org/about/history/",
+       "https://appalachianhistory.net/2014/06/wwi-german-internment-camp-in-western-nc.html",
+       "https://www.wunc.org/politics/2026-01-30/hot-springs-helene-recovery-madison-county-federal-help"
+      ]
+     }
     },
     {
      "id": "br1",
@@ -386,7 +527,19 @@
      "time": "09:30",
      "note": "冬季 9:00–17:00，15:30 停售，步道 16:00 关（已核实）。成人 $25 / $30 / $35（按日期档，另加税费，已核实）。上山车道很陡、很弯。",
      "v": "ok",
-     "src": "https://grandfather.com/winter-visits/"
+     "src": "https://grandfather.com/winter-visits/",
+     "read": {
+      "story": "Grandfather Mountain 最高峰 Calloway Peak 约 1,812 米（5,946 英尺）。名字来自从远处看，山脊的轮廓像一个仰面躺着的老爷爷的侧脸。把它变成景点的是 Hugh Morton：他从外公手里继承了这座山，1952 年修通上山的路、建起吊桥，一辈子拍照、宣传、保护这座山。1992 年它成为联合国教科文组织的“人与生物圈保护区”，据说是第一个获此称号的私人土地。2006 年 Morton 去世后，州政府买下后山设立州立公园，景区部分则交给非营利基金会经营。",
+      "see": [
+       "上山路上找 Profile 的视角：山脊像老人的侧脸",
+       "沿途的观景停车点可以停下拍云海（看天气）"
+      ],
+      "src": [
+       "https://www.ncpedia.org/grandfather-mountain",
+       "https://en.wikipedia.org/wiki/Grandfather_Mountain",
+       "https://grandfather.com/winter-visits/"
+      ]
+     }
     },
     {
      "id": "bridge",
@@ -397,7 +550,21 @@
      "time": "10:15",
      "note": "海拔约 1,600 米，风大、比镇上冷很多。吊桥在雷电、大风、结冰时关闭；山“半关”时吊桥不开，现场可买折扣票（已核实）。Bridge Trail 看当天开放情况。",
      "v": "ok",
-     "src": "https://grandfather.com/swinging-bridge/"
+     "src": "https://grandfather.com/swinging-bridge/",
+     "read": {
+      "story": "Mile High Swinging Bridge 的“一英里高”说的是海拔（约 1,600 米），不是离地高度——桥下的山缝其实只有 24 米（80 英尺）深。桥长约 70 米（228 英尺），1952 年 9 月 2 日由州长剪彩，号称全美最高的悬索步行桥；现在这座是 1999 年重建的。“Swinging”是因为老桥在风里真的会晃，新桥稳多了，但风大时还是有感觉。山上的动物园区叫 Mildred the Bear 栖息地，纪念 1968 年从亚特兰大动物园来的母熊 Mildred，她是山上第一位“动物居民”。",
+      "see": [
+       "走到桥中间往下看那道山缝，再抬头看远处一层层的山",
+       "桥另一头的岩石上可以远眺，晴天能看很远",
+       "动物栖息地：黑熊、河獭、美洲狮、白头海雕、马鹿，冬天动物可能躲起来，河獭通常最活泼",
+       "风很大，帽子和手机抓紧"
+      ],
+      "src": [
+       "https://grandfather.com/swinging-bridge/",
+       "https://grandfather.com/75years/",
+       "https://grandfather.com/visit/things-to-do/wildlife-habitats/"
+      ]
+     }
     },
     {
      "id": "brtown",
@@ -407,7 +574,20 @@
      "lon": -81.678,
      "time": "14:30",
      "note": "逛街、喝咖啡、圣诞装饰。晚饭在镇上，周二部分餐厅休息，Rosemary 提前看。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Blowing Rock 小镇 1889 年前后建镇，海拔约 1,070 米，一百多年来都是北卡人夏天避暑的地方。名字来自镇边一块悬在 Johns River 峡谷上方的崖石（The Blowing Rock）：西北风顺着峡谷壁往上冲，扔下去的轻东西会被吹回来。Ripley's《信不信由你》说这里是“全世界唯一雪往上飘的地方”。传说有好几个版本：一位原住民勇士在部族和爱人之间两难，从崖上跳下，一阵风又把他吹回了姑娘身边。维基百科说这多半是为了吸引游客编的故事。这个景点 1933 年开放，号称北卡最老的旅游景点。",
+      "see": [
+       "主街两边的小店和圣诞装饰，冬天晚上灯很好看",
+       "想去崖石本身（The Blowing Rock 景点）：11–12 月每天 9–17 点，天气不好会关，在镇外几分钟车程",
+       "在崖上扔一片纸巾/树叶，看它会不会被吹回来",
+       "崖上能看到 Grandfather Mountain、Table Rock 等远山"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Blowing_Rock,_North_Carolina",
+       "https://theblowingrock.com/rates-and-hours/"
+      ]
+     }
     }
    ],
    "alt": "Grandfather 因天气全关：改 Valle Crucis 老 Mast General Store（百年杂货铺）+ Boone 市区；或把 Grandfather 挪到 12/23 早上 9:00（上山 3 小时，13:00 出发去 Durham，Duke 改到 12/24）。"
@@ -442,7 +622,18 @@
      "lon": -78.9228,
      "time": "12:15",
      "note": "离 Duke 东校区很近（估计）。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Ninth Street 原来是 Duke 家族 1892 年建的 Erwin 纱厂的工人村。纱厂没开公司商店，而是让私人商户开店，于是长出了一条热闹的小街。纱厂 1986 年关门，红砖厂房改成了公寓和办公。这条街离 Duke 东校区只有一个街区，是 Duke 学生常来吃饭逛书店的地方。",
+      "see": [
+       "Regulator Bookshop（1976 年开的独立书店）",
+       "街尾的红砖老 Erwin 纱厂大楼"
+      ],
+      "src": [
+       "https://www.ourstate.com/streets-with-a-story-durhams-ninth-street/",
+       "https://indyweek.com/news/ninth-street-journal/ninth-street-durham-a-love-story/"
+      ]
+     }
     },
     {
      "id": "dukechapel",
@@ -453,7 +644,21 @@
      "time": "13:15",
      "note": "12/24 有平安夜礼拜（14:00、17:00、20:00、23:00），12/25 关闭（教堂日历，已核实）。12/23 白天能否参观未核实：去之前打 919-681-9488。",
      "v": "ok",
-     "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1"
+     "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1",
+     "read": {
+      "story": "Duke 家族靠烟草和电力发家。1924 年 James B. Duke 设立 4,000 万美元的 Duke Endowment，同年 Trinity College 改名 Duke University。教堂 1930 年奠基、1935 年落成。它的总设计师是非裔建筑师 Julian Abele——费城 Trumbauer 事务所的首席设计师，Duke 西校区大部分建筑出自他手，但在种族隔离年代长期没有署名。教堂是学院哥特式，钟塔高约 64 米（210 英尺），仿照坎特伯雷大教堂；石头来自 Hillsborough 附近 Duke 自家的采石场。",
+      "see": [
+       "77 扇彩色玻璃窗，用了 100 多万片玻璃，下午阳光斜进来时最好看",
+       "3 台大管风琴：1932 年的 Aeolian、1976 年的 Flentrop（入口上方）、1997 年的 Brombaugh（纪念小堂里）",
+       "塔里有 50 口钟的钟琴，碰上演奏就站在草坪上听",
+       "祭坛旁的纪念小堂：Washington Duke 和两个儿子的白色大理石石棺（每具约 30 吨）",
+       "站远一点在 Abele Quad 拍钟塔全景——这片广场就是以 Julian Abele 命名的"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Duke_University_Chapel",
+       "https://www.dukeendowment.org/about/history-legacy"
+      ]
+     }
     },
     {
      "id": "dukegardens",
@@ -464,7 +669,19 @@
      "time": "14:15",
      "note": "免费。开放时间几个来源不一致（常见说法 9:00 到天黑），停车约 $2/小时，用 PayByPhone（估计）。冬天没什么花，主要看园林和日式池塘。",
      "v": "est",
-     "src": "https://gardens.duke.edu"
+     "src": "https://gardens.duke.edu",
+     "read": {
+      "story": "花园以 Benjamin Duke 的夫人 Sarah P. Duke 命名。1934 年一位医生说服她出钱在校园的一个山沟里种花，结果几场洪水把花都冲没了；后来她女儿 Mary Duke Biddle 出钱在高处重建，请园林设计师 Ellen Biddle Shipman 做了今天的梯台花园。现在约 55 英亩、免费开放，一年 60 多万访客。",
+      "see": [
+       "Historic Core 的梯台（Terraces）：一层层石台往下走，冬天花少，正好看清园林的骨架",
+       "Culberson 亚洲植物园：日式池塘、红色拱桥和竹林——冬天最好拍的就是这一块",
+       "Blomquist 本地植物园：北卡本土植物"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Sarah_P._Duke_Gardens",
+       "https://gardens.duke.edu/about/who-we-are/"
+      ]
+     }
     },
     {
      "id": "oldwell",
@@ -474,7 +691,21 @@
      "lon": -79.05123,
      "time": "16:00",
      "note": "离 Duke 约 20 分钟。天黑前拍 Old Well 和老校区。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "UNC 1789 年获得特许、1795 年开始招生。它自称“美国第一所开门招生的公立大学”——佐治亚大学特许得更早，但开学更晚，所以“最老的公立大学”这个头衔有好几所学校在争。Old Well 原来真的是全校的水源；今天这个小圆亭是 1897 年改建的，造型仿照凡尔赛宫的“爱神庙”。传统：开学第一天喝一口 Old Well 的水，这学期就会走运、拿全 A（现在接的是自来水）。",
+      "see": [
+       "Old Well 本身：白色圆柱小亭，正面拍最经典",
+       "旁边的 Old East：1793 年奠基，被称为美国最老的公立大学建筑",
+       "往北走 McCorkle Place 的老校园草坪，大树很好看",
+       "去饮水口装模作样喝一口，拍照留念"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Old_Well",
+       "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill",
+       "https://en.wikipedia.org/wiki/Old_East"
+      ]
+     }
     },
     {
      "id": "franklin",
@@ -484,7 +715,17 @@
      "lon": -79.0558,
      "time": "17:30",
      "note": "学生街，放假期间人少、部分店歇业（估计）。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Franklin Street 以 Benjamin Franklin 命名，从 1790 年代就叫这个名字，是 Chapel Hill 的主街，一边就是 UNC 校园。每次 UNC 男篮赢了 Duke 或拿全国冠军，学生就会“冲上 Franklin”庆祝：2009 年超过 4.5 万人，2017 年超过 5.5 万人。1982 年球迷把街涂成了 Carolina 蓝，之后每逢进决赛，店里干脆不卖蓝色油漆了。",
+      "see": [
+       "街边店里的 Carolina 蓝周边",
+       "想象一下几万人挤满这条街的样子"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/Franklin_Street_(Chapel_Hill)"
+      ]
+     }
     },
     {
      "id": "rduhotel1",
@@ -520,7 +761,21 @@
      "time": "10:00",
      "note": "户外雕塑公园免费，天亮到天黑开放（已核实）。室内展馆周三至周日 10–17，但 12/24 可能关（去年 12/24–26 关，2026 年未核实，打 919-839-6262）。",
      "v": "ok",
-     "src": "https://ncartmuseum.org/plan-your-visit/"
+     "src": "https://ncartmuseum.org/plan-your-visit/",
+     "read": {
+      "story": "北卡美术馆的常设展从 1947 年起就免费。馆外的 Museum Park 约 164 英亩，有两英里步道和十几件为这块地专门做的户外艺术，天亮到天黑免费开放——平安夜室内可能不开，户外照样能逛。",
+      "see": [
+       "Gyre（Thomas Sayre，1999）：三个巨大的铁锈色混凝土椭圆环“长”在草地上，每个约 45 米长，是公园的招牌",
+       "Cloud Chamber for the Trees and Sky（Chris Drury，2003）：一个石头小屋，进去关门，屋顶小孔把外面的天空和树倒着投在地上——就是一个大号的小孔成像，晴天下午效果最好",
+       "西馆旁的 Rodin 雕塑花园",
+       "Barbara Kruger 的《Picture This》在露天剧场那边（剧场 2026 年在施工）"
+      ],
+      "src": [
+       "https://ncartmuseum.org/plan-your-visit/museum-park/",
+       "https://en.wikipedia.org/wiki/Cloud_Chamber_for_the_Trees_and_Sky",
+       "https://en.wikipedia.org/wiki/North_Carolina_Museum_of_Art"
+      ]
+     }
     },
     {
      "id": "belltower",
@@ -530,7 +785,19 @@
      "lon": -78.6635,
      "time": "11:45",
      "note": "免费，外观拍照 20 分钟。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "NC State 钟楼是一战纪念碑，纪念在一战中阵亡的校友。1921 年奠基，因为没钱、又赶上大萧条和二战，修修停停，1937 年石工才完工，1949 年才正式落成。塔高约 35 米（115 英尺），用了约 1,400 吨花岗岩。从 1999 年前后开始，学校每次重大胜利就把钟楼打成红色；阵亡将士纪念日和退伍军人节也亮红灯。",
+      "see": [
+       "正面拍整座塔，花岗岩在阳光下是暖灰色",
+       "塔底的纪念铭文",
+       "晚上如果亮红灯就赶上了好时候"
+      ],
+      "src": [
+       "https://www.ncsu.edu/belltower",
+       "https://bricklayers.history.ncsu.edu/items/show/3"
+      ]
+     }
     },
     {
      "id": "raleighlunch",
@@ -540,7 +807,17 @@
      "lon": -78.6382,
      "time": "12:30",
      "note": "下午早点吃，平安夜很多店 14:00–15:00 就关（估计）。",
-     "v": "est"
+     "v": "est",
+     "read": {
+      "story": "Raleigh 是北卡首府，1792 年专门选址建来当首都。市中心的州议会大厦 1840 年完工，希腊复兴式，1973 年被列为国家历史地标。",
+      "see": [
+       "议会大厦圆顶下有一尊华盛顿像，是 Canova 原作的复制品（原作 1831 年随旧楼烧毁）",
+       "广场上有三位北卡出生的总统（Polk、Jackson、Andrew Johnson）的雕像"
+      ],
+      "src": [
+       "https://en.wikipedia.org/wiki/North_Carolina_State_Capitol"
+      ]
+     }
     },
     {
      "id": "dukeeve",
@@ -551,7 +828,18 @@
      "time": "17:00",
      "note": "17:00 场（教堂日历，已核实），通常坐满，提前 45 分钟到。也可以选 14:00 场。不想去就回酒店休息。",
      "v": "ok",
-     "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1"
+     "src": "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1",
+     "read": {
+      "story": "Duke Chapel 的平安夜礼拜是 Durham 的老传统：一天四场，最后 23:00 那场是烛光下的“九篇经课与颂歌”（Nine Lessons and Carols）。免费，但很快坐满，进门有安检。就算不信教，在 1930 年代的哥特式教堂里听管风琴和唱诗班，也是很难得的体验。",
+      "see": [
+       "提前到，坐在中殿能同时看到彩窗和入口上方的 Flentrop 管风琴",
+       "礼拜中别拍照、手机静音，结束后可以在门外拍灯光下的钟塔"
+      ],
+      "src": [
+       "https://chapel.duke.edu/news/join-glory-christmas-duke-chapel/",
+       "https://chapel.duke.edu/calendar/?date=2026-12-24T00%3A00%3A00Z&page=1"
+      ]
+     }
     },
     {
      "id": "rduhotel2",
@@ -613,7 +901,17 @@
    "tags": [
     "#温泉备选",
     "#要预约"
-   ]
+   ],
+   "read": {
+    "story": "Asheville 城南山坡上的日式风格温泉 Spa，主打树林里的私人户外热水池，也有按摩和住宿。Helene 之后一直在营业（2026 年仍有游客评价）。官网说 2026 年线上预订在改版，最稳的是直接打电话订。",
+    "see": [
+     "户外池子在树林里，晚上去更有感觉",
+     "冬天泡完出来很冷，带好拖鞋和外套"
+    ],
+    "src": [
+     "https://shojispa.com/packages/"
+    ]
+   }
   },
   {
    "id": "mast",
@@ -625,7 +923,18 @@
    "tags": [
     "#下雪天备选",
     "#老店"
-   ]
+   ],
+   "read": {
+    "story": "Mast General Store 的老店在 Valle Crucis，1883 年由 Henry Taylor 开张，1897 年 W.W. Mast 入股，后来 Mast 家经营到 1977 年。1980 年新主人重开，现在已经在好几个城市开了分店，但这家是“原版”。1973 年列入美国国家史迹名录。",
+    "see": [
+     "前屋角落里还在用的 Valle Crucis 邮局，一排老式木邮箱",
+     "吱呀作响的木地板和老货架"
+    ],
+    "src": [
+     "https://en.wikipedia.org/wiki/Mast_General_Store",
+     "https://www.ourstate.com/a-living-tradition-original-mast-general-store-in-valle-crucis/"
+    ]
+   }
   },
   {
    "id": "natsci",
@@ -637,7 +946,18 @@
    "tags": [
     "#免费",
     "#12/24关门"
-   ]
+   ],
+   "read": {
+    "story": "东南部最大的自然史博物馆，也是北卡最老的博物馆，常设展免费。招牌是一具 Acrocanthosaurus（高棘龙）骨架，绰号“Acro”，是这种恐龙最完整的骨架之一。",
+    "see": [
+     "三楼的“南方恐怖”展厅看高棘龙",
+     "“Willo”：一具奇异龙化石，胸腔里那块东西曾被认为是心脏化石，现在科学界已经不这么认为了——看说明牌怎么写"
+    ],
+    "src": [
+     "https://en.wikipedia.org/wiki/North_Carolina_Museum_of_Natural_Sciences",
+     "https://www.naturalsciences.org/visit/hours-admission"
+    ]
+   }
   },
   {
    "id": "lakelure",
@@ -648,7 +968,19 @@
    "note": "Chimney Rock 旁边；Pretty Place 去不了时的补充（估计，灾后部分设施仍在修）。",
    "tags": [
     "#备选"
-   ]
+   ],
+   "read": {
+    "story": "Lake Lure 是人工湖：1925 年 Morse 家族（就是买下 Chimney Rock 的那家）在 Broad 河上筑坝发电，1927 年蓄满，面积约 290 公顷。湖名据说是 Lucius Morse 的太太起的。1987 年电影《辣身舞》（Dirty Dancing）的主要外景地之一就在这里，剧组住在 Lake Lure Inn。Helene 让洪水漫过大坝，湖被整个放干、清了一年淤泥和残骸，2026 年 2 月开始重新蓄水，夏天已经有人在湖边玩了。",
+    "see": [
+     "Lake Lure Inn 的老楼，当年《辣身舞》剧组住在这里",
+     "从湖边能看到 Chimney Rock 峡谷",
+     "湖边原来的“花桥”（Flowering Bridge）被 Helene 冲毁了，看到工地别意外"
+    ],
+    "src": [
+     "https://en.wikipedia.org/wiki/Lake_Lure,_North_Carolina",
+     "https://www.townoflakelure.com/community/page/town-lake-lure-begins-refilling-lake-following-hurricane-helene-recovery-efforts"
+    ]
+   }
   }
  ],
  "todo": [
