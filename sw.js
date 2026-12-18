@@ -1,5 +1,5 @@
 // 离线缓存：网页/脚本/样式/数据 network-first（有网用最新，没网用缓存）；图片 cache-first；地图瓦片不缓存。
-const V='nc-v2';
+const V='nc-v3';
 const CORE=['./','index.html','style.css','dash.css','nc.css','mobile.css','app.js','mobile.js','trip.json','routes.geojson','manifest.webmanifest','img/icon-180.png','img/icon-192.png'];
 const CDN=['https://unpkg.com/leaflet@1.9.4/dist/leaflet.css','https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE).then(()=>Promise.all(CDN.map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting()));});
