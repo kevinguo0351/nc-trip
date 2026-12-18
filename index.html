@@ -1,7 +1,11 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="北卡之旅">
+<meta name="format-detection" content="telephone=yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/icon-180.png"><link rel="icon" href="img/icon-192.png">
 <meta name="theme-color" content="#2f5d50">
 <meta name="description" content="北卡山区 + 三角区 12/18–12/25：每日行程、地图、预订清单、电话、打包、预算。">
 <meta property="og:title" content="北卡山区 + 三角区 · 12/18–12/25">
@@ -11,8 +15,10 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="dash.css">
 <link rel="stylesheet" href="nc.css">
+<link rel="stylesheet" href="mobile.css">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script defer src="app.js"></script>
+<script defer src="mobile.js"></script>
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>

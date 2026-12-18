@@ -64,6 +64,7 @@ function render(){
  $('team').innerHTML = `<p class="muted">${esc(T.intro)}</p><div class="team-grid">${T.roles.map(r=>`<div class="panel team-card" style="--c:${PCOL[r.name]}"><h3><span class="avatar">${esc(r.name[0])}</span>${esc(r.name)}<small> · ${esc(r.title)}</small></h3><h4>负责</h4>${L_(r.owns)}<h4>具体要做</h4>${L_(r.do)}</div>`).join('')}</div><div class="panel" style="margin-top:16px"><h3>团队规则</h3>${L_(T.rules)}</div>`;
  $('tips').innerHTML = trip.tips.map(x=>`<li>${esc(x)}</li>`).join('');
  renderTodos(); renderDashboard(); renderGantt();
+ window.onRendered?.();
 }
 
 /* ---------- todos ---------- */
@@ -130,6 +131,7 @@ function selectDay(date, scroll=true, fit=true){
   const d=trip.days.find(x=>x.date===date), hud=$('map-hud');
   if(d){ const dr=driving(d.date); hud.hidden=false; hud.style.setProperty('--c',d.color); hud.innerHTML=`<b>${shortDate(d.date)} ${esc(d.dow)}</b> ${esc(d.short)}<span>🚗 ${dr.km} 公里 · ${duration(dr.min)} · 📍 ${d.stops.length}</span>`; } else hud.hidden=true; }
  if(scroll&&date!=='all'){ programmaticUntil=Date.now()+1200; $(`day-${date}`).scrollIntoView({behavior:motion?'smooth':'auto',block:'start'}); }
+ window.onDaySelected?.(date);
 }
 function hot(key,on){ markers.get(key)?.getElement()?.classList.toggle('hot',on); document.querySelector(`.stop-button[data-stop="${key}"]`)?.classList.toggle('hot',on); }
 function initMap(){
@@ -145,7 +147,7 @@ function initMap(){
   const stops=d.stops.map((s,i)=>{ const peers=shared.get(`${s.lat},${s.lon}`), a=2*Math.PI*peers.indexOf(s)/peers.length; const p=peers.length>1?[s.lat+.0009*Math.sin(a),s.lon+.0011*Math.cos(a)]:[s.lat,s.lon];
    const key=`${d.date}:${i}`;
    const m=L.marker(p,{title:`${shortDate(d.date)} #${i+1} ${s.name}`,icon:stopIcon(d.color,i,false),riseOnHover:true}).bindPopup(popup(s),{closeButton:false,autoPanPadding:[30,30]}).addTo(map);
-   m.on('click',()=>{ if(selected!==d.date) selectDay(d.date,false,false); focusListItem(key); });
+   m.on('click',()=>{ if(selected!==d.date) selectDay(d.date,false,false); focusListItem(key); window.onMarkerClick?.(key); });
    m.on('mouseover',()=>hot(key,true)); m.on('mouseout',()=>hot(key,false));
    markers.set(key,m); return m; });
   dayLayers.set(d.date,{route,stops,color:d.color}); });
@@ -153,9 +155,11 @@ function initMap(){
  trip.extras.forEach((s,i)=>{ const m=L.marker([s.lat,s.lon],{title:s.name,icon:L.divIcon({className:'extra-marker',html:`<span>${emoji[s.cat]||'📍'}</span>`,iconSize:[26,26],iconAnchor:[13,13]})}).bindPopup(popup(s),{closeButton:false}).addTo(extraLayer); markers.set(`extra:${i}`,m); });
  if($('extras-toggle').checked) extraLayer.addTo(map);
  selectDay('all',false,true);
+ window.onMapReady?.();
 }
 function focusListItem(key){ const b=document.querySelector(`.stop-button[data-stop="${key}"]`); if(!b) return; b.classList.add('flash'); setTimeout(()=>b.classList.remove('flash'),1400); if(desktop()){ programmaticUntil=Date.now()+1200; b.scrollIntoView({behavior:motion?'smooth':'auto',block:'center'}); } }
 function showStop(key){
+ if(!desktop()&&window.Mobile) return Mobile.stopSheet(key);
  const ex=key.startsWith('extra:'); const s = ex ? trip.extras[+key.split(':')[1]] : trip.days.find(d=>d.date===key.split(':')[0]).stops[+key.split(':')[1]];
  if(!map){ window.open(`https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lon}`,'_blank','noopener'); return; }
  if(ex){ $('extras-toggle').checked=true; extraLayer.addTo(map); } else selectDay(key.split(':')[0],false,false);
@@ -176,7 +180,7 @@ function bindEvents(){
  $('days').addEventListener('click',e=>{ const b=e.target.closest('button[data-stop]'); if(b) showStop(b.dataset.stop); });
  $('days').addEventListener('mouseover',e=>{ const b=e.target.closest('button[data-stop]'); if(b) hot(b.dataset.stop,true); });
  $('days').addEventListener('mouseout',e=>{ const b=e.target.closest('button[data-stop]'); if(b) hot(b.dataset.stop,false); });
- $('gantt-day').addEventListener('click',e=>{ const b=e.target.closest('[data-stop]'); if(b){ programmaticUntil=Date.now()+1400; $('journey').scrollIntoView({behavior:motion?'smooth':'auto'}); setTimeout(()=>showStop(b.dataset.stop),motion?500:0); } });
+ $('gantt-day').addEventListener('click',e=>{ const b=e.target.closest('[data-stop]'); if(b&&!desktop()&&window.Mobile){ Mobile.stopSheet(b.dataset.stop); return; } if(b){ programmaticUntil=Date.now()+1400; $('journey').scrollIntoView({behavior:motion?'smooth':'auto'}); setTimeout(()=>showStop(b.dataset.stop),motion?500:0); } });
  $('gantt-tabs').addEventListener('click',e=>{ const b=e.target.closest('[data-gday]'); if(b){ ganttDay=+b.dataset.gday; renderGanttDay(); } });
  $('extras').addEventListener('click',e=>{ const b=e.target.closest('[data-extra]'); if(b) showStop(`extra:${b.dataset.extra}`); });
  $('todo').addEventListener('change',e=>{ if(!e.target.matches('[data-todo]')) return; checked[e.target.dataset.todo]=e.target.checked; try{ localStorage.setItem(TODO_KEY,JSON.stringify(checked)); }catch{}
