@@ -86,7 +86,7 @@ button,.btn,.day-pill,.k-card,.legend-chip{position:relative;overflow:hidden}
 .gd{position:relative;min-width:760px;padding-top:26px}
 .gd-axis{position:absolute;top:0;left:190px;right:0;height:20px}
 .gd-axis span{position:absolute;transform:translateX(-50%);font-size:11px;color:var(--muted)}
-.gd-sun{position:absolute;top:22px;bottom:0;margin-left:190px;background:linear-gradient(90deg,#f8b77e33,#18363b22);border-radius:8px;pointer-events:none;width:auto}
+.gd-sun{position:absolute;top:22px;bottom:0;left:calc(var(--gl,190px) + (100% - var(--gl,190px) - 24px) * var(--f,0));right:24px;background:linear-gradient(90deg,#f8b77e33,#18363b22);border-radius:8px;pointer-events:none;width:auto}
 .gd-row{display:grid;grid-template-columns:190px 1fr;align-items:center;min-height:36px}
 .gd-label{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
 .gd-track{position:relative;height:28px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(10% - 1px),#eef2ef calc(10% - 1px),#eef2ef 10%)}
